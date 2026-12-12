@@ -1,0 +1,177 @@
+[
+  {
+    "date": "2026-12-12",
+    "shift": "N",
+    "start_utc": "2026-12-12T18:00:00+00:00",
+    "end_utc": "2026-12-13T02:00:00+00:00",
+    "workload": "HIGH",
+    "reason": "Turbulence (CAT): DTI ≥8 over 73% of airspace; Icing: icing ≥6 h over 56% of airspace",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "LOW",
+        "detail": "0% of airspace ≥1 TS hour · max 0 h · CAPE max 48 J/kg",
+        "driver": ""
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "HIGH",
+        "detail": "DTI max 23 near FL320 · 73% of airspace ≥8",
+        "driver": "DTI ≥8 over 73% of airspace"
+      },
+      {
+        "name": "Icing",
+        "level": "HIGH",
+        "detail": "81% of airspace ≥3 icing h · max 9 h · FL115–FL186 · FZL ~FL117",
+        "driver": "icing ≥6 h over 56% of airspace"
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "LOW",
+        "detail": "max 0.16 in · 0% of airspace >1 in",
+        "driver": ""
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "date": "2026-12-13",
+    "shift": "N",
+    "start_utc": "2026-12-13T18:00:00+00:00",
+    "end_utc": "2026-12-14T02:00:00+00:00",
+    "workload": "HIGH",
+    "reason": "Turbulence (CAT): DTI ≥8 over 60% of airspace; Icing: icing ≥6 h over 99% of airspace; Heavy precipitation: >2.0 in over 11% of airspace",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "LOW",
+        "detail": "11% of airspace ≥1 TS hour · max 9 h · CAPE max 1,748 J/kg",
+        "driver": ""
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "HIGH",
+        "detail": "DTI max 14 near FL285 · 60% of airspace ≥8",
+        "driver": "DTI ≥8 over 60% of airspace"
+      },
+      {
+        "name": "Icing",
+        "level": "HIGH",
+        "detail": "100% of airspace ≥3 icing h · max 9 h · FL115–FL210 · FZL ~FL120",
+        "driver": "icing ≥6 h over 99% of airspace"
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "HIGH",
+        "detail": "max 6.81 in · 18% of airspace >1 in",
+        "driver": ">2.0 in over 11% of airspace"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "date": "2026-12-14",
+    "shift": "N",
+    "start_utc": "2026-12-14T18:00:00+00:00",
+    "end_utc": "2026-12-15T02:00:00+00:00",
+    "workload": "HIGH",
+    "reason": "Turbulence (CAT): DTI ≥12 over 11% of airspace; Icing: icing ≥6 h over 96% of airspace; Heavy precipitation: >2.0 in over 16% of airspace",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "MODERATE",
+        "detail": "35% of airspace ≥1 TS hour · max 6 h · CAPE max 2,565 J/kg",
+        "driver": "TS ≥1 h over 35% of airspace"
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "HIGH",
+        "detail": "DTI max 19 near FL255 · 24% of airspace ≥8",
+        "driver": "DTI ≥12 over 11% of airspace"
+      },
+      {
+        "name": "Icing",
+        "level": "HIGH",
+        "detail": "100% of airspace ≥3 icing h · max 9 h · FL125–FL210 · FZL ~FL128",
+        "driver": "icing ≥6 h over 96% of airspace"
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "HIGH",
+        "detail": "max 5.25 in · 37% of airspace >1 in",
+        "driver": ">2.0 in over 16% of airspace"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "date": "2026-12-15",
+    "shift": "N",
+    "start_utc": "2026-12-15T18:00:00+00:00",
+    "end_utc": "2026-12-16T02:00:00+00:00",
+    "workload": "HIGH",
+    "reason": "Turbulence (CAT): DTI ≥8 over 95% of airspace",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "LOW",
+        "detail": "0% of airspace ≥1 TS hour · max 1 h · CAPE max 609 J/kg",
+        "driver": ""
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "HIGH",
+        "detail": "DTI max 36 near FL255 · 95% of airspace ≥8",
+        "driver": "DTI ≥8 over 95% of airspace"
+      },
+      {
+        "name": "Icing",
+        "level": "LOW",
+        "detail": "17% of airspace ≥3 icing h · max 9 h · FL140–FL210 · FZL ~FL105",
+        "driver": ""
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "LOW",
+        "detail": "max 0.50 in · 0% of airspace >1 in",
+        "driver": ""
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "date": "2026-12-16",
+    "shift": "N",
+    "start_utc": "2026-12-16T18:00:00+00:00",
+    "end_utc": "2026-12-17T02:00:00+00:00",
+    "workload": "LOW",
+    "reason": "No hazard reaches moderate thresholds",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "LOW",
+        "detail": "0% of airspace ≥1 TS hour · max 0 h · CAPE max 19 J/kg",
+        "driver": ""
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "LOW",
+        "detail": "DTI max 10 near FL365 · 13% of airspace ≥8",
+        "driver": ""
+      },
+      {
+        "name": "Icing",
+        "level": "LOW",
+        "detail": "0% of airspace ≥3 icing h · max 0 h · FZL ~FL130",
+        "driver": ""
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "LOW",
+        "detail": "max 0.00 in · 0% of airspace >1 in",
+        "driver": ""
+      }
+    ],
+    "warnings": []
+  }
+]
