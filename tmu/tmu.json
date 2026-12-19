@@ -1,0 +1,304 @@
+{
+  "issued": "2026-12-19T06:20Z",
+  "day": "2026-12-19",
+  "sources": "HRRR 2026-12-19 00Z/04Z (thunderstorms) · NBM v4 2026-12-19 05Z (thunder probability, IFR/LIFR, LLWS, freezing rain) · GFS 0.25° (NOAA, AWS) 2026-12-19 00:00Z (thunder signal, turbulence FL240–FL390, icing FL025–FL210)",
+  "periods": [
+    {
+      "period": "AM",
+      "name": "Morning",
+      "image": "tmu_AM.png",
+      "start_utc": "2026-12-19T10:00:00+00:00",
+      "end_utc": "2026-12-19T18:00:00+00:00",
+      "local": "0500–1300 EST",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "key": "ts",
+          "kind": "HAZARD",
+          "name": "Thunderstorms",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0687,
+          "hours": "0600–0800L, 1000–1200L",
+          "detail": "HRRR storms, tops to 24 kft",
+          "source": "HRRR + NBM + GFS"
+        },
+        {
+          "key": "turb_sev",
+          "kind": "HAZARD",
+          "name": "Severe turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.9394,
+          "hours": "0500–1300L",
+          "detail": "DTI ≥ 12 (max 52) · ~FL240–FL379",
+          "source": "GFS"
+        },
+        {
+          "key": "turb_ext",
+          "kind": "HAZARD",
+          "name": "Extreme turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.8601,
+          "hours": "0500–1300L",
+          "detail": "DTI ≥ 16 (max 52) · ~FL240–FL374",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_sev",
+          "kind": "HAZARD",
+          "name": "Severe icing",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0521,
+          "hours": "0500–1100L, 1300L",
+          "detail": "Deep supercooled layer FL047–FL161",
+          "source": "NBM + GFS"
+        },
+        {
+          "key": "ifr",
+          "kind": "AWARENESS",
+          "name": "IFR / LIFR",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        },
+        {
+          "key": "turb_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.968,
+          "hours": "0500–1300L",
+          "detail": "DTI ≥ 8 (max 52) · ~FL240–FL379",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate icing",
+          "present": true,
+          "available": true,
+          "area_frac": 0.3153,
+          "hours": "0500–1300L",
+          "detail": "Icing potential ≥ 0.5 for ≥ 2 h · FL050–FL158 · FZL ~FL084",
+          "source": "GFS"
+        },
+        {
+          "key": "llws",
+          "kind": "AWARENESS",
+          "name": "Low-level wind shear",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        }
+      ]
+    },
+    {
+      "period": "PM",
+      "name": "Afternoon",
+      "image": "tmu_PM.png",
+      "start_utc": "2026-12-19T18:00:00+00:00",
+      "end_utc": "2026-12-20T02:00:00+00:00",
+      "local": "1300–2100 EST",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "key": "ts",
+          "kind": "HAZARD",
+          "name": "Thunderstorms",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0036,
+          "hours": "1400L",
+          "detail": "HRRR storms, tops to -3 kft",
+          "source": "HRRR + NBM + GFS"
+        },
+        {
+          "key": "turb_sev",
+          "kind": "HAZARD",
+          "name": "Severe turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.9579,
+          "hours": "1300–2100L",
+          "detail": "DTI ≥ 12 (max 41) · ~FL240–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "turb_ext",
+          "kind": "HAZARD",
+          "name": "Extreme turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.8972,
+          "hours": "1300–2100L",
+          "detail": "DTI ≥ 16 (max 41) · ~FL240–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_sev",
+          "kind": "HAZARD",
+          "name": "Severe icing",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0035,
+          "hours": "1300L",
+          "detail": "Deep supercooled layer",
+          "source": "NBM + GFS"
+        },
+        {
+          "key": "ifr",
+          "kind": "AWARENESS",
+          "name": "IFR / LIFR",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        },
+        {
+          "key": "turb_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.984,
+          "hours": "1300–2100L",
+          "detail": "DTI ≥ 8 (max 41) · ~FL240–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate icing",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0792,
+          "hours": "1300–2100L",
+          "detail": "Icing potential ≥ 0.5 for ≥ 2 h · FL061–FL149 · FZL ~FL115",
+          "source": "GFS"
+        },
+        {
+          "key": "llws",
+          "kind": "AWARENESS",
+          "name": "Low-level wind shear",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        }
+      ]
+    },
+    {
+      "period": "MID",
+      "name": "Overnight",
+      "image": "tmu_MID.png",
+      "start_utc": "2026-12-20T02:00:00+00:00",
+      "end_utc": "2026-12-20T10:00:00+00:00",
+      "local": "2100–0500 EST",
+      "date": "2026-12-19",
+      "items": [
+        {
+          "key": "ts",
+          "kind": "HAZARD",
+          "name": "Thunderstorms",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "HRRR + NBM + GFS"
+        },
+        {
+          "key": "turb_sev",
+          "kind": "HAZARD",
+          "name": "Severe turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.8989,
+          "hours": "2100–0500L",
+          "detail": "DTI ≥ 12 (max 36) · ~FL240–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "turb_ext",
+          "kind": "HAZARD",
+          "name": "Extreme turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.7502,
+          "hours": "2100–0500L",
+          "detail": "DTI ≥ 16 (max 36) · ~FL252–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_sev",
+          "kind": "HAZARD",
+          "name": "Severe icing",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM + GFS"
+        },
+        {
+          "key": "ifr",
+          "kind": "AWARENESS",
+          "name": "IFR / LIFR",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        },
+        {
+          "key": "turb_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate turbulence (CAT)",
+          "present": true,
+          "available": true,
+          "area_frac": 0.9807,
+          "hours": "2100–0500L",
+          "detail": "DTI ≥ 8 (max 36) · ~FL240–FL380",
+          "source": "GFS"
+        },
+        {
+          "key": "ice_mod",
+          "kind": "AWARENESS",
+          "name": "Moderate icing",
+          "present": true,
+          "available": true,
+          "area_frac": 0.0068,
+          "hours": "2100–2200L, 0000–0100L",
+          "detail": "Icing potential ≥ 0.5 for ≥ 2 h · FL051–FL054 · FZL ~FL127",
+          "source": "GFS"
+        },
+        {
+          "key": "llws",
+          "kind": "AWARENESS",
+          "name": "Low-level wind shear",
+          "present": false,
+          "available": true,
+          "area_frac": 0.0,
+          "hours": "",
+          "detail": "",
+          "source": "NBM"
+        }
+      ]
+    }
+  ]
+}
