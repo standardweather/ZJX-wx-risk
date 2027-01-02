@@ -1,0 +1,37 @@
+[
+  {
+    "date": "2027-01-03",
+    "shift": "F",
+    "start_utc": "2027-01-03T10:15:00+00:00",
+    "end_utc": "2027-01-03T18:15:00+00:00",
+    "workload": "LOW",
+    "reason": "No hazard reaches moderate thresholds",
+    "hazards": [
+      {
+        "name": "Thunderstorms",
+        "level": "LOW",
+        "detail": "0% of airspace ≥1 TS hour · max 0 h · CAPE max 125 J/kg",
+        "driver": ""
+      },
+      {
+        "name": "Turbulence (CAT)",
+        "level": "LOW",
+        "detail": "DTI max 12 near FL255 · 9% of airspace ≥8",
+        "driver": ""
+      },
+      {
+        "name": "Icing",
+        "level": "LOW",
+        "detail": "0% of airspace ≥3 icing h · max 6 h · FZL ~FL110",
+        "driver": ""
+      },
+      {
+        "name": "Heavy precipitation",
+        "level": "LOW",
+        "detail": "max 0.08 in · 0% of airspace >1 in",
+        "driver": ""
+      }
+    ],
+    "warnings": []
+  }
+]
